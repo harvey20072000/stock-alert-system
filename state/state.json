@@ -2,7 +2,7 @@
   "taiex_ma60_deviation": {
     "is_triggered": false,
     "last_value": -16.3592,
-    "last_checked_at": "2026-12-13T03:13:18.065292+08:00",
+    "last_checked_at": "2026-12-13T16:03:35.510193+08:00",
     "last_triggered_at": "2026-06-26T17:57:53.412319+08:00"
   },
   "tsmc_up_200pct": {
@@ -14,19 +14,19 @@
   "0050_drawdown_20pct": {
     "is_triggered": true,
     "last_value": 26.0515,
-    "last_checked_at": "2026-12-13T03:13:18.343901+08:00",
+    "last_checked_at": "2026-12-13T16:03:35.625752+08:00",
     "last_triggered_at": "2026-12-07T11:41:24.727728+08:00"
   },
   "qqq_break_ma120": {
     "is_triggered": true,
     "last_value": -9.0349,
-    "last_checked_at": "2026-12-13T03:13:18.710750+08:00",
+    "last_checked_at": "2026-12-13T16:03:35.759877+08:00",
     "last_triggered_at": "2026-10-30T03:08:29.968116+08:00"
   },
   "spy_rsi_overbought": {
     "is_triggered": false,
     "last_value": 36.7873,
-    "last_checked_at": "2026-12-13T03:13:18.961734+08:00",
+    "last_checked_at": "2026-12-13T16:03:35.913545+08:00",
     "last_triggered_at": null
   }
 }
